@@ -239,6 +239,13 @@
       margin-right: auto;
     }
 
+    .home-slider .owl-item .main-area > img.hero-banner {
+      width: min(50%, 420px);
+      max-width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
     @media (max-width: 991.98px) {
       .main-area {
         flex-direction: column;
@@ -260,6 +267,10 @@
       .hero-banner {
         width: min(78vw, 360px);
         margin-top: -1rem;
+      }
+
+      .home-slider .owl-item .main-area > img.hero-banner {
+        width: min(78vw, 360px);
       }
     }
 
@@ -303,6 +314,10 @@
       .hero-banner {
         width: min(84vw, 330px);
         margin-top: 0;
+      }
+
+      .home-slider .owl-item .main-area > img.hero-banner {
+        width: min(84vw, 330px);
       }
     }
 
